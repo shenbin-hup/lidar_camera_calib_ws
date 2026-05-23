@@ -1,0 +1,26 @@
+# ROS build artifacts
+build/
+devel/
+install/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Large data / bags
+*.bag
+*.pcd
+*.png
+*.jpg
+*.mp4
+data/
+
+# Temporary files
+*.log
+*.swp
+.DS_Store
